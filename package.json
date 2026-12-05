@@ -1,0 +1,10 @@
+{
+  "name": "reliable-http-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small, dependency-free HTTP service",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
